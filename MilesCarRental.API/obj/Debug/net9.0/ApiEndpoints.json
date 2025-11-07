@@ -1,0 +1,31 @@
+[
+  {
+    "ContainingType": "MilesCarRental.API.Controllers.VehiclesController",
+    "Method": "SearchVehicles",
+    "RelativePath": "api/Vehicles/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MilesCarRental.Application.DTOs.Requests.VehicleSearchRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  }
+]

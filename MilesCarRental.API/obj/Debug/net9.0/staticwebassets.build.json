@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ekyTg9MXj/7e8Bm8z+jBpclE2ZKE7CxaiNtNYHNKsrc=",
+  "Source": "MilesCarRental.API",
+  "BasePath": "_content/MilesCarRental.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

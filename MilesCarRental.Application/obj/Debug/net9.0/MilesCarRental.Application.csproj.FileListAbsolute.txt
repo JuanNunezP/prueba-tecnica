@@ -1,0 +1,15 @@
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\bin\Debug\net9.0\MilesCarRental.Application.deps.json
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\bin\Debug\net9.0\MilesCarRental.Application.dll
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\bin\Debug\net9.0\MilesCarRental.Application.pdb
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\bin\Debug\net9.0\MilesCarRental.Domain.dll
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\bin\Debug\net9.0\MilesCarRental.Domain.pdb
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCar.6E69A7A5.Up2Date
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.dll
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\refint\MilesCarRental.Application.dll
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\MilesCarRental.Application.pdb
+C:\Users\USUARIO\Desktop\Prueba Tecnica\MilesCarRental\MilesCarRental.Application\obj\Debug\net9.0\ref\MilesCarRental.Application.dll
